@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-W85KN65L');</script>
+  <!-- End Google Tag Manager -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>رحلة فارس — الموقع الرسمي والمشاريع التعليمية (farislearns.com)</title>
+  <meta name="description" content="الموقع الرسمي لرحلة فارس (farislearns): بوابة موحّدة تجمع أحدث الأخبار والحلقات والمشاريع التعليمية المجانية مثل منصة LDA لتحليل البيانات ومنصة KeyFlow للكتابة السريعة." />
+  <meta name="theme-color" content="#1e1b4b" />
+  <link rel="canonical" href="https://farislearns.com/" />
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ar_SA" />
+  <meta property="og:site_name" content="رحلة فارس — farislearns" />
+  <meta property="og:url" content="https://farislearns.com/" />
+  <meta property="og:title" content="رحلة فارس — المشاريع التعليمية وآخر التحديثات" />
+  <meta property="og:description" content="تصفح أحدث الأخبار والحلقات، وانتقل مباشرة إلى منصة LDA لتحليل البيانات ومنصة KeyFlow للكتابة السريعة." />
+
+  <!-- Branded SVG Favicon (FL) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23312e81'/%3E%3Cstop offset='55%25' stop-color='%234f46e5'/%3E%3Cstop offset='100%25' stop-color='%2306b6d4'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ccircle cx='48' cy='16' r='5' fill='%23fbbf24'/%3E%3Ctext x='30' y='44' text-anchor='middle' font-family='Arial,sans-serif' font-weight='900' font-size='28' fill='%23ffffff'%3EFL%3C/text%3E%3C/svg%3E" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Cairo & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Unified Dark Mode Init (Synced with LDA) -->
+  <script>
+    (function () {
+      try {
+        var savedTheme = localStorage.getItem('lda_theme_mode');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        if (savedTheme === 'dark' || (!savedTheme && prefersDark)) {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (_) {}
+    })();
+  </script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Cairo', 'Inter', 'sans-serif'],
+            mono: ['Inter', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    @keyframes fadeSlideIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fade-in { animation: fadeSlideIn 0.25s ease-out forwards; }
+    .ltr-tag { direction: ltr; unicode-bidi: isolate; }
+
+    /* ==================== UNIFIED DARK MODE SYSTEM (MATCHING LDA) ==================== */
+    html.dark body { background-color: #020617; color: #e2e8f0; }
+    html.dark .bg-white { background-color: #0f172a !important; }
+    html.dark .bg-slate-50,
+    html.dark .bg-slate-100,
+    html.dark .hover\:bg-slate-50:hover { background-color: #1e293b !important; }
+    html.dark .bg-slate-200 { background-color: #334155 !important; }
+    html.dark .bg-indigo-50,
+    html.dark .bg-indigo-100 { background-color: rgba(79, 70, 229, 0.18) !important; }
+    html.dark .bg-sky-50,
+    html.dark .bg-sky-100 { background-color: rgba(14, 165, 233, 0.16) !important; }
+    html.dark .bg-emerald-50,
+    html.dark .bg-emerald-100 { background-color: rgba(16, 185, 129, 0.16) !important; }
+    html.dark .bg-amber-50,
+    html.dark .bg-amber-100 { background-color: rgba(245, 158, 11, 0.16) !important; }
+    html.dark .bg-rose-50 { background-color: rgba(244, 63, 94, 0.16) !important; }
+    html.dark .border-slate-100,
+    html.dark .border-slate-200,
+    html.dark .border-slate-200\/80 { border-color: #334155 !important; }
+    html.dark .border-indigo-200 { border-color: rgba(99, 102, 241, 0.38) !important; }
+    html.dark .border-sky-200 { border-color: rgba(56, 189, 248, 0.35) !important; }
+    html.dark .border-emerald-200 { border-color: rgba(16, 185, 129, 0.4) !important; }
+    html.dark .border-amber-200,
+    html.dark .border-amber-300 { border-color: rgba(245, 158, 11, 0.4) !important; }
+    html.dark .text-slate-900 { color: #f8fafc !important; }
+    html.dark .text-slate-800 { color: #f1f5f9 !important; }
+    html.dark .text-slate-700 { color: #cbd5e1 !important; }
+    html.dark .text-slate-600,
+    html.dark .text-slate-500 { color: #94a3b8 !important; }
+    html.dark .text-slate-400 { color: #64748b !important; }
+    html.dark .text-indigo-900,
+    html.dark .text-indigo-800,
+    html.dark .text-indigo-700 { color: #a5b4fc !important; }
+    html.dark .text-sky-800,
+    html.dark .text-sky-700 { color: #7dd3fc !important; }
+    html.dark .text-emerald-800,
+    html.dark .text-emerald-700 { color: #6ee7b7 !important; }
+    html.dark .text-amber-900,
+    html.dark .text-amber-800 { color: #fcd34d !important; }
+    html.dark .bg-amber-400,
+    html.dark .bg-amber-400 * { color: #020617 !important; }
+    html.dark footer { background-color: #0f172a !important; border-color: #1e293b !important; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-indigo-600 selection:text-white min-h-screen flex flex-col overflow-x-hidden transition-colors duration-200">
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-W85KN65L"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+  <!-- ==================== HERO & UNIFIED NAVIGATION ==================== -->
+  <header class="bg-gradient-to-l from-indigo-950 via-indigo-900 to-slate-900 text-white shadow-lg border-b border-indigo-800/60">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 pt-5 pb-8 sm:pt-6 sm:pb-10 space-y-6">
+      <!-- Top Bar -->
+      <nav aria-label="التنقل الرئيسي" class="flex flex-wrap items-center justify-between gap-3">
+        <a href="index.html" class="inline-flex items-center gap-2 bg-indigo-800/70 hover:bg-indigo-800 border border-indigo-600/50 text-indigo-100 text-xs sm:text-sm font-bold px-3.5 py-1.5 rounded-full transition">
+          <span>🚀</span>
+          <span class="font-extrabold text-white">رحلة فارس</span>
+          <span class="opacity-50">•</span>
+          <span class="ltr-tag font-mono text-amber-300" dir="ltr">farislearns.com</span>
+        </a>
+
+        <div class="flex flex-wrap items-center gap-2">
+          <a href="index.html" class="px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-bold bg-white/20 text-white border border-white/25 transition">
+            الرئيسية
+          </a>
+          <a href="#projects" class="px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-bold text-indigo-100 hover:bg-white/10 border border-transparent hover:border-white/15 transition">
+            المشاريع
+          </a>
+          <a href="#news" class="px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-bold text-indigo-100 hover:bg-white/10 border border-transparent hover:border-white/15 transition">
+            أحدث الأخبار
+          </a>
+          <a href="about.html" class="px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-bold text-indigo-100 hover:bg-white/10 border border-transparent hover:border-white/15 transition">
+            نبذة عني
+          </a>
+          <button
+            type="button"
+            onclick="toggleTheme()"
+            aria-label="تبديل الوضع الداكن والفاتح"
+            class="inline-flex items-center gap-1.5 bg-white/10 hover:bg-white/20 border border-white/20 text-white text-xs sm:text-sm font-bold px-3.5 py-1.5 rounded-full transition cursor-pointer"
+          >
+            <span id="themeToggleIcon">🌙</span>
+            <span id="themeToggleLabel">الوضع الداكن</span>
+          </button>
+        </div>
+      </nav>
+
+      <!-- Hero Content -->
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6 pt-2">
+        <div class="space-y-3.5 max-w-2xl">
+          <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight leading-snug">
+            أهلاً بك في بوابة <span class="text-amber-300">رحلة فارس</span> للتعلم والتقنية
+          </h1>
+          <p class="text-indigo-200 text-sm sm:text-base leading-relaxed">
+            هنا تجد جميع مشاريعي التعليمية المجانية، أحدث الحلقات والتحديثات، وأدوات تفاعلية مصممة بعناية لتسهيل تعلم <strong class="text-white">تحليل البيانات</strong>، <strong class="text-white">البرمجة</strong>، و<strong class="text-white">مهارات الإنتاجية</strong> بأسلوب عملي وواضح.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-2.5 pt-1">
+            <a href="/LDA/" class="inline-flex items-center gap-2 bg-amber-400 hover:bg-amber-300 text-slate-950 font-extrabold text-sm px-5 py-2.5 rounded-xl transition shadow-md">
+              <span>📊</span>
+              <span>ادخل منصة LDA لتحليل البيانات</span>
+              <span>⬅️</span>
+            </a>
+            <a href="https://www.youtube.com/@farislearns" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-rose-600 hover:bg-rose-500 text-white border border-rose-400/40 font-extrabold text-sm px-4 py-2.5 rounded-xl transition shadow-sm">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-4 h-4 shrink-0" aria-hidden="true">
+                <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+              </svg>
+              <span>قناة اليوتيوب</span>
+            </a>
+            <a href="about.html" class="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 text-white border border-white/20 font-bold text-sm px-4 py-2.5 rounded-xl transition">
+              <span>👤</span>
+              <span>نبذة عني</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick Hub Summary Card -->
+        <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl p-5 w-full lg:w-80 shrink-0 space-y-3">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-bold text-indigo-200">نظرة سريعة على المنصة</span>
+            <span class="text-[11px] font-extrabold bg-emerald-400/20 text-emerald-200 border border-emerald-400/30 px-2.5 py-0.5 rounded-full">نشط</span>
+          </div>
+          <div class="grid grid-cols-2 gap-2.5 text-center">
+            <div class="bg-slate-950/35 rounded-xl p-3 border border-white/10">
+              <div class="text-lg font-extrabold text-amber-300">2+</div>
+              <div class="text-[11px] text-indigo-200 mt-0.5">منصات تفاعلية</div>
+            </div>
+            <div class="bg-slate-950/35 rounded-xl p-3 border border-white/10">
+              <div class="text-lg font-extrabold text-sky-300">100%</div>
+              <div class="text-[11px] text-indigo-200 mt-0.5">محتوى مجاني</div>
+            </div>
+          </div>
+          <p class="text-[11px] text-indigo-200/90 leading-relaxed pt-1">
+            كل المشاريع المستضافة هنا تعمل تحت نطاق موحّد وآمن <span class="ltr-tag font-mono text-white" dir="ltr">farislearns.com</span>.
+          </p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== MAIN CONTENT ==================== -->
+  <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-8 space-y-10">
+
+    <!-- 1. PROJECTS HUB SECTION -->
+    <section id="projects" class="space-y-4">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+        <div>
+          <span class="text-xs font-extrabold text-indigo-700 bg-indigo-50 border border-indigo-200 px-2.5 py-0.5 rounded-full">المشاريع والمنصات</span>
+          <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900 mt-2">بوابة المشاريع التفاعلية</h2>
+        </div>
+        <p class="text-xs sm:text-sm text-slate-500">اختر المشروع الذي تريد البدء به مباشرة</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+        <!-- Project 1: LDA -->
+        <article class="bg-white rounded-2xl p-5 border border-slate-200/80 border-t-4 border-t-indigo-600 shadow-sm hover:shadow-md transition flex flex-col justify-between gap-4 animate-fade-in">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <span class="w-10 h-10 rounded-xl bg-indigo-50 text-indigo-700 border border-indigo-200 flex items-center justify-center text-xl">📊</span>
+              <span class="inline-flex items-center gap-1 text-xs font-extrabold px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200">
+                <span>🟢</span> متاح الآن
+              </span>
+            </div>
+            <div>
+              <h3 class="text-lg font-extrabold text-slate-900">منصة LDA لتحليل البيانات</h3>
+              <p class="text-xs sm:text-sm text-slate-600 mt-1.5 leading-relaxed">
+                خطة دراسية تفاعلية لمدة 30 يوماً (120 مصطلحاً) مع نطق إنجليزي فوري، واختبارات يومية تراكمية وسجل أخطاء تلقائي تمهيداً لشهادة <span class="ltr-tag font-mono font-bold text-indigo-700" dir="ltr">PL-300</span>.
+              </p>
+            </div>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="text-[11px] font-mono font-semibold px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 border border-slate-200">Excel</span>
+              <span class="text-[11px] font-mono font-semibold px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 border border-slate-200">Power BI</span>
+              <span class="text-[11px] font-mono font-semibold px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 border border-slate-200">SQL</span>
+              <span class="text-[11px] font-mono font-semibold px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 border border-slate-200">Python</span>
+            </div>
+          </div>
+          <a href="/LDA/" class="w-full inline-flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-extrabold text-sm transition shadow-sm">
+            <span>افتح منصة LDA</span>
+            <span>⬅️</span>
+          </a>
+        </article>
+
+        <!-- Project 2: KeyFlow -->
+        <article class="bg-white rounded-2xl p-5 border border-slate-200/80 border-t-4 border-t-sky-500 shadow-sm hover:shadow-md transition flex flex-col justify-between gap-4 animate-fade-in">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <span class="w-10 h-10 rounded-xl bg-sky-50 text-sky-700 border border-sky-200 flex items-center justify-center text-xl">⌨️</span>
+              <span class="inline-flex items-center gap-1 text-xs font-extrabold px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200">
+                <span>🟢</span> متاح الآن
+              </span>
+            </div>
+            <div>
+              <h3 class="text-lg font-extrabold text-slate-900">منصة KeyFlow للكتابة السريعة</h3>
+              <p class="text-xs sm:text-sm text-slate-600 mt-1.5 leading-relaxed">
+                محاكي تفاعلي للتدريب على الطباعة باللمس باللغة العربية واختبار سرعة الكتابة ودقتها (<span class="ltr-tag font-mono font-bold text-sky-700" dir="ltr">WPM</span>) بمعايير الاختبارات العملية.
+              </p>
+            </div>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="text-[11px] font-semibold px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 border border-slate-200">طباعة باللمس</span>
+              <span class="text-[11px] font-semibold px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 border border-slate-200">اختبار سرعة</span>
+            </div>
+          </div>
+          <a href="https://keyflow.odoo.com" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl bg-sky-600 hover:bg-sky-700 text-white font-extrabold text-sm transition shadow-sm">
+            <span>جرّب KeyFlow</span>
+            <span>↗️</span>
+          </a>
+        </article>
+
+        <!-- Project 3: Future / Channel Hub -->
+        <article class="bg-white rounded-2xl p-5 border border-slate-200/80 border-t-4 border-t-amber-500 shadow-sm hover:shadow-md transition flex flex-col justify-between gap-4 animate-fade-in">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <span class="w-10 h-10 rounded-xl bg-amber-50 text-amber-800 border border-amber-200 flex items-center justify-center text-xl">🎥</span>
+              <span class="inline-flex items-center gap-1 text-xs font-extrabold px-2.5 py-1 rounded-full bg-amber-50 text-amber-800 border border-amber-200">
+                <span>✨</span> حلقات أسبوعية
+              </span>
+            </div>
+            <div>
+              <h3 class="text-lg font-extrabold text-slate-900">قناة رحلة فارس التعليمية</h3>
+              <p class="text-xs sm:text-sm text-slate-600 mt-1.5 leading-relaxed">
+                شروحات مرئية قصيرة ومركّزة في تحليل البيانات، البرمجة، وتطوير المهارات التقنية، مرتبطة مباشرة بالتطبيقات والاختبارات الموجودة على الموقع.
+              </p>
+            </div>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="text-[11px] font-mono font-semibold px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 border border-slate-200">@farislearns</span>
+              <span class="text-[11px] font-semibold px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 border border-slate-200">يوتيوب</span>
+            </div>
+          </div>
+          <a href="https://www.youtube.com/@farislearns" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-extrabold text-sm transition shadow-sm">
+            <span>زيارة القناة</span>
+            <span>↗️</span>
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <!-- 2. LATEST NEWS & UPDATES SECTION -->
+    <section id="news" class="space-y-4">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+        <div>
+          <span class="text-xs font-extrabold text-emerald-700 bg-emerald-50 border border-emerald-200 px-2.5 py-0.5 rounded-full">آخر المستجدات</span>
+          <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900 mt-2">أحدث الأخبار والتحديثات</h2>
+        </div>
+        <p class="text-xs sm:text-sm text-slate-500">متابعة سريعة لآخر ما أُطلق في الموقع والقناة</p>
+      </div>
+
+      <div id="newsContainer" class="grid grid-cols-1 md:grid-cols-3 gap-4"></div>
+    </section>
+
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="bg-white border-t border-slate-200 py-6 px-4 sm:px-6 text-xs sm:text-sm text-slate-500 mt-8">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3">
+      <div class="flex items-center gap-2">
+        <span>© 2026 <strong class="text-slate-800">رحلة فارس</strong></span>
+        <span class="opacity-40">•</span>
+        <span class="ltr-tag font-mono" dir="ltr">farislearns.com</span>
+      </div>
+      <div class="flex flex-wrap items-center gap-4">
+        <a href="about.html" class="hover:text-indigo-700 font-semibold transition">نبذة عني</a>
+        <a href="/LDA/" class="hover:text-indigo-700 font-semibold transition">منصة LDA</a>
+        <a href="mailto:me@farislearns.com" class="hover:text-indigo-700 font-semibold transition ltr-tag font-mono" dir="ltr">me@farislearns.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    /* ==================== سهلة التعديل: أضف أي خبر جديد في بداية هذه القائمة ==================== */
+    const LATEST_NEWS = [
+      {
+        date: '27 ديسمبر 2026',
+        tag: 'إطلاق رسمي',
+        tagClass: 'bg-indigo-50 text-indigo-700 border-indigo-200',
+        title: 'إطلاق الموقع الرسمي الموحّد farislearns.com',
+        summary: 'توحيد جميع المشاريع التعليمية تحت نطاق واحد آمن مع تفعيل الحماية وتسهيل الوصول السريع للمنصات.',
+        link: 'about.html',
+        linkText: 'تعرّف أكثر على الرحلة',
+      },
+      {
+        date: 'ديسمبر 2026',
+        tag: 'منصة LDA',
+        tagClass: 'bg-emerald-50 text-emerald-700 border-emerald-200',
+        title: 'إتاحة الأيام 1 إلى 4 في خطة تحليل البيانات',
+        summary: 'دروس تأسيس تحليل البيانات، أنواع البيانات، جودتها، والإحصاء الوصفي متاحة الآن مع النطق الإنجليزي والاختبارات.',
+        link: '/LDA/',
+        linkText: 'ابدأ المذاكرة الآن',
+      },
+      {
+        date: 'نوفمبر 2026',
+        tag: 'أداة KeyFlow',
+        tagClass: 'bg-sky-50 text-sky-700 border-sky-200',
+        title: 'إطلاق محاكي الطباعة السريعة KeyFlow',
+        summary: 'تطوير واجهة تدريبية للكتابة العربية باللمس مع حساب دقيق للسرعة الصافية ونسبة الأخطاء.',
+        link: 'https://keyflow.odoo.com',
+        linkText: 'انتقل للأداة',
+        external: true,
+      },
+    ];
+
+    function renderNews() {
+      const container = document.getElementById('newsContainer');
+      if (!container) return;
+      container.innerHTML = LATEST_NEWS.map((item) => `
+        <article class="bg-white rounded-2xl p-5 border border-slate-200/80 shadow-sm flex flex-col justify-between gap-3.5 animate-fade-in">
+          <div class="space-y-2.5">
+            <div class="flex items-center justify-between gap-2 text-xs">
+              <span class="font-extrabold px-2.5 py-0.5 rounded-full border ${item.tagClass}">${item.tag}</span>
+              <span class="text-slate-400 font-semibold">${item.date}</span>
+            </div>
+            <h3 class="text-base font-extrabold text-slate-900 leading-snug">${item.title}</h3>
+            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">${item.summary}</p>
+          </div>
+          <a
+            href="${item.link}"
+            ${item.external ? 'target="_blank" rel="noopener noreferrer"' : ''}
+            class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-extrabold text-indigo-700 hover:text-indigo-900 pt-2 border-t border-slate-100 transition"
+          >
+            <span>${item.linkText}</span>
+            <span>${item.external ? '↗️' : '⬅️'}</span>
+          </a>
+        </article>
+      `).join('');
+    }
+
+    const THEME_STORAGE_KEY = 'lda_theme_mode';
+    function updateThemeToggleUI() {
+      const isDark = document.documentElement.classList.contains('dark');
+      const iconEl = document.getElementById('themeToggleIcon');
+      const labelEl = document.getElementById('themeToggleLabel');
+      if (iconEl) iconEl.textContent = isDark ? '☀️' : '🌙';
+      if (labelEl) labelEl.textContent = isDark ? 'الوضع الفاتح' : 'الوضع الداكن';
+    }
+    function toggleTheme() {
+      const isDark = document.documentElement.classList.toggle('dark');
+      try { localStorage.setItem(THEME_STORAGE_KEY, isDark ? 'dark' : 'light'); } catch (_) {}
+      updateThemeToggleUI();
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      updateThemeToggleUI();
+      renderNews();
+    });
+  </script>
+</body>
+</html>
